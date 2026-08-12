@@ -14,6 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+<script src="meta-pixel.js"></script>
 <style>
 :root {
   --cream: #F7F1E7;
@@ -847,7 +848,7 @@ input:focus, textarea:focus, select:focus { outline: none; border-color: #2F5D4C
   </div>
 </footer>
 
-<!-- Aviso informativo: el sitio solo utiliza almacenamiento local técnico. -->
+<!-- Aviso de consentimiento: «Entendido» activa las cookies de marketing de Meta. -->
 <aside id="cookie-notice" class="cookie-notice" aria-labelledby="cookie-notice-title" aria-describedby="cookie-notice-text">
   <div class="cookie-notice__stamp" aria-hidden="true">
     <svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -856,8 +857,8 @@ input:focus, textarea:focus, select:focus { outline: none; border-color: #2F5D4C
     </svg>
   </div>
   <div>
-    <strong id="cookie-notice-title" class="cookie-notice__title">Solo lo esencial</strong>
-    <p id="cookie-notice-text" class="cookie-notice__text">No usamos cookies de analítica, publicidad ni seguimiento. Este aviso aparecerá en cada visita y permanecerá visible hasta que pulses «Entendido».</p>
+    <strong id="cookie-notice-title" class="cookie-notice__title">Medición de la experiencia</strong>
+    <p id="cookie-notice-text" class="cookie-notice__text">Utilizamos Meta Pixel para medir visitas y conversiones. Al pulsar «Entendido» aceptas sus cookies de marketing. El aviso aparecerá en cada visita.</p>
     <div class="cookie-notice__links">
       <a href="#politica-cookies" class="legal-link" data-legal-policy="cookies">Política de cookies</a>
       <a href="#politica-privacidad" class="legal-link" data-legal-policy="privacy">Política de privacidad</a>
@@ -1207,6 +1208,7 @@ var legalTrigger = null;
 
 
 function dismissCookieNotice() {
+  if (window.LittleItalyMeta) window.LittleItalyMeta.acceptMarketing();
   document.getElementById('cookie-notice').classList.remove('is-visible');
 }
 
