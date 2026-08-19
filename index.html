@@ -14,7 +14,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
-<script src="meta-pixel.js"></script>
 <style>
 :root {
   --cream: #F7F1E7;
@@ -62,17 +61,6 @@ input:focus, textarea:focus, select:focus { outline: none; border-color: #2F5D4C
 .btn-g:hover { background: #325840 !important; }
 .nav-link:hover { color: #D6402B !important; }
 .card-hover:hover { transform: translateY(-4px); transition: transform 0.3s ease; }
-@keyframes cookieNoticeIn { from { opacity: 0; transform: translateY(22px) rotate(-0.5deg); } to { opacity: 1; transform: translateY(0) rotate(-0.5deg); } }
-.cookie-notice { position: fixed; left: 18px; bottom: 18px; z-index: 1000; display: none; grid-template-columns: auto 1fr auto; align-items: center; gap: 16px; width: min(680px, calc(100vw - 36px)); padding: 15px 16px; background: #FBF7F1; border: 2px solid #2D2D2D; box-shadow: 8px 8px 0 rgba(45,45,45,0.22), 0 18px 48px rgba(45,45,45,0.24); transform: rotate(-0.5deg); }
-.cookie-notice.is-visible { display: grid; animation: cookieNoticeIn 0.48s cubic-bezier(.2,.8,.2,1) both; }
-.cookie-notice__stamp { width: 47px; height: 47px; display: grid; place-items: center; flex-shrink: 0; background: #E8DCCB; border: 2px solid #2D2D2D; border-radius: 50%; transform: rotate(-7deg); }
-.cookie-notice__title { display: block; margin-bottom: 3px; color: #2F5D4C; font-family: 'Playfair Display', serif; font-size: 16px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; }
-.cookie-notice__text { color: #2D2D2D; font-family: 'Montserrat', sans-serif; font-size: 12px; line-height: 1.5; }
-.cookie-notice__links { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 6px; }
-.cookie-notice__links a { color: #2F5D4C; font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
-.cookie-notice__button { min-width: 104px; padding: 12px 15px; color: #F7F1E7; background: #D6402B; border: 0; cursor: pointer; font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 900; letter-spacing: 0.12em; text-transform: uppercase; transition: background 0.2s ease, transform 0.2s ease; }
-.cookie-notice__button:hover { background: #b83a24; transform: translateY(-2px); }
-.cookie-notice__button:focus-visible,
 .legal-dialog button:focus-visible,
 .legal-link:focus-visible { outline: 3px solid #E8DCCB; outline-offset: 3px; }
 .legal-dialog { width: min(820px, calc(100vw - 28px)); max-height: min(86vh, 780px); margin: auto; padding: 0; color: #2D2D2D; background: #F7F1E7; border: 2px solid #2D2D2D; box-shadow: 14px 14px 0 rgba(227,163,55,0.72); overflow: hidden; }
@@ -181,9 +169,6 @@ input:focus, textarea:focus, select:focus { outline: none; border-color: #2F5D4C
   .photo-carousel-set { gap: 16px; padding: 28px 16px 28px 0; }
   .carousel-photo { width: min(var(--photo-w), 72vw); height: min(var(--photo-h), 230px); padding: 7px 7px 24px; }
   .carousel-photo figcaption { bottom: 6px; font-size: 12px; }
-  .cookie-notice { left: 10px; bottom: 10px; grid-template-columns: auto 1fr; gap: 11px; width: calc(100vw - 20px); padding: 13px; box-shadow: 5px 5px 0 rgba(45,45,45,0.22), 0 12px 32px rgba(45,45,45,0.24); transform: none; }
-  .cookie-notice__stamp { width: 40px; height: 40px; }
-  .cookie-notice__button { grid-column: 1 / -1; width: 100%; padding: 11px 14px; }
   .legal-dialog__body { padding: 22px 18px 28px; }
   .legal-storage-table { display: block; overflow-x: auto; }
 }
@@ -848,26 +833,6 @@ input:focus, textarea:focus, select:focus { outline: none; border-color: #2F5D4C
   </div>
 </footer>
 
-<!-- Aviso de consentimiento: «Entendido» activa las cookies de marketing de Meta. -->
-<aside id="cookie-notice" class="cookie-notice" aria-labelledby="cookie-notice-title" aria-describedby="cookie-notice-text">
-  <div class="cookie-notice__stamp" aria-hidden="true">
-    <svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M22.8 11.2a5.8 5.8 0 0 1-7-7A10.8 10.8 0 1 0 22.8 11.2Z" fill="#FBF7F1" stroke="#2D2D2D" stroke-width="1.8"/>
-      <circle cx="8.2" cy="10" r="1.4" fill="#D6402B"/><circle cx="12.2" cy="17.2" r="1.4" fill="#2F5D4C"/><circle cx="7.4" cy="18.5" r="1" fill="#2D2D2D"/>
-    </svg>
-  </div>
-  <div>
-    <strong id="cookie-notice-title" class="cookie-notice__title">Medición de la experiencia</strong>
-    <p id="cookie-notice-text" class="cookie-notice__text">Utilizamos Meta Pixel para medir visitas y conversiones. Al pulsar «Entendido» aceptas sus cookies de marketing. El aviso aparecerá en cada visita.</p>
-    <div class="cookie-notice__links">
-      <a href="#politica-cookies" class="legal-link" data-legal-policy="cookies">Política de cookies</a>
-      <a href="#politica-privacidad" class="legal-link" data-legal-policy="privacy">Política de privacidad</a>
-      <a href="#aviso-legal" class="legal-link" data-legal-policy="legal">Aviso legal</a>
-    </div>
-  </div>
-  <button type="button" id="cookie-dismiss" class="cookie-notice__button">Entendido</button>
-</aside>
-
 <dialog id="legal-dialog" class="legal-dialog" aria-labelledby="legal-dialog-title">
   <div class="legal-dialog__header">
     <div>
@@ -1207,11 +1172,6 @@ document.querySelectorAll('.fade-in').forEach(function(el) { observer.observe(el
 var legalTrigger = null;
 
 
-function dismissCookieNotice() {
-  if (window.LittleItalyMeta) window.LittleItalyMeta.acceptMarketing();
-  document.getElementById('cookie-notice').classList.remove('is-visible');
-}
-
 function openLegalPolicy(policy, trigger) {
   var dialog = document.getElementById('legal-dialog');
   var title = document.getElementById('legal-dialog-title');
@@ -1262,15 +1222,11 @@ document.querySelectorAll('.spotify-banner, .ticket-purchase-button').forEach(fu
   }, { passive: true });
 });
 
-document.getElementById('cookie-dismiss').addEventListener('click', dismissCookieNotice);
 document.getElementById('legal-dialog-close').addEventListener('click', closeLegalPolicy);
 document.getElementById('legal-dialog').addEventListener('click', function(event) {
   if (event.target === event.currentTarget) closeLegalPolicy();
 });
 
-window.setTimeout(function() {
-  document.getElementById('cookie-notice').classList.add('is-visible');
-}, 650);
 </script>
 </body>
 </html>
