@@ -1,44 +1,33 @@
-# Little Italy Ads — Estado final local
+# Little Italy Ads — Estado local actualizado
 
-**Última actualización:** 2026-08-19
+**Última actualización:** 2026-08-20
 
 **Repositorio:** `jralmiron/littleitaly`
 
-**Rama:** `feat/ads-landing`
+**Rama:** `main`
 
-**Base inspeccionada:** `7a579b29223670ee182bd043f7a24acd03e259eb`
+**Base sincronizada antes de cambios:** `572cf6a2424c49b00549e3fa5ee4c2538edcf31c`
 
-## Completado
+## Cambios locales preparados
 
-- Auditoría externa del primer resultado.
-- Rechazo del rediseño por incumplir la fidelidad a la Home.
-- Reconstrucción íntegra de `/ads` desde la Home española.
-- Paridad literal de textos, imágenes y CSS comercial.
-- Conversión de los cinco enlaces de entradas en enlaces directos a Zibarit sin cambios visuales.
-- Pixel aislado en `/ads` con consentimiento y solo dos eventos permitidos.
-- Retirada de Meta de todas las rutas generales y eliminación de `Purchase`.
-- Pruebas de sintaxis, rutas, recursos, consentimiento, idempotencia y eventos.
-- Limpieza de documentación y activos del rediseño descartado.
+- `/ads` pasa de ser copia completa de la Home a landing minimalista para Meta.
+- Se añade `imgs/landing-meta.jpeg` como imagen estática principal aprobada.
+- El botón principal de `/ads` abre la ticketera oficial `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`.
+- El botón secundario de `/ads` lleva a la web completa.
+- Se conserva el consentimiento con aceptación/rechazo y el Pixel aislado en `/ads`.
+- Los CTA de entradas/tickets de `index.html` y `en/index.html` apuntan a la nueva URL de Zibarit.
+- Se actualiza el texto de la sección `El Festival` en la Home española y la sección `The Festival` en la Home inglesa según el copy entregado por el usuario.
 
-## Publicación autorizada
+## Pendiente
 
-- Commit: `actualización_ads`.
-- Push: rama `feat/ads-landing`.
-
-## Fuera del alcance autorizado
-
-- PR o merge.
-- Despliegue en producción.
-- Prueba posterior al despliegue en Meta Events Manager.
+- Revisión visual final por el usuario.
+- Autorización expresa para commit, push y despliegue.
 
 ## Gates
 
 | Gate | Estado |
 | --- | --- |
-| Contexto y alcance | APROBADO |
-| Auditoría técnica | APROBADO |
-| Fidelidad de diseño y contenido | APROBADO |
-| Implementación local | APROBADO |
-| QA técnico y paridad | APROBADO |
-| Commit y push | AUTORIZADOS |
-| PR, merge y despliegue | NO AUTORIZADOS |
+| Contexto y alcance | APROBADO POR NUEVO ENCARGO |
+| Implementación local | EN REVISIÓN |
+| QA técnico | PENDIENTE |
+| Commit, push y despliegue | NO AUTORIZADOS |

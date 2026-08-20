@@ -1,34 +1,28 @@
-# Little Italy Ads — Informe de implementación final
+# Little Italy Ads — Informe de implementación local
 
-**Fecha:** 2026-08-19
+**Fecha:** 2026-08-20
 
-**Rama local:** `feat/ads-landing`
+**Rama local:** `main`
 
-**Estado:** IMPLEMENTACIÓN CORREGIDA
+**Estado:** IMPLEMENTACIÓN LOCAL PREPARADA / SIN PUBLICAR
 
 ## Resultado
 
-- `ads/index.html` se reconstruyó directamente desde la Home española actual.
-- Se conservaron los 173 nodos de texto comercial detectados y las 35 imágenes de la Home.
-- El CSS comercial coincide byte a byte una vez excluido el bloque técnico del aviso de consentimiento.
-- Se eliminaron el copy, la composición, las tarjetas y los recursos del rediseño descartado.
-- Los cinco enlaces de entradas de `/ads` conservan texto y aspecto, pero abren directamente la ticketera oficial.
-
-## Diferencias técnicas de `/ads`
-
-- Rutas de imágenes, PDF y favicon ajustadas con `../`.
-- `canonical` propio y `noindex, follow`.
-- Atributos `target`, `rel` y `data-ticket-cta` en los cinco enlaces de entradas.
-- Aviso de medición integrado con la estética existente.
+- `ads/index.html` se sustituye por una landing minimalista para campañas Meta.
+- La landing usa la imagen estática `imgs/landing-meta.jpeg` entregada por el usuario.
+- `/ads` tiene solo dos enlaces principales: `Comprar entradas` y `Ver toda la información`.
+- El botón de compra abre `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`, sin coma final.
+- Se conserva el consentimiento de medición con aceptar/rechazar.
 - `ads/meta-pixel.js` mantiene únicamente `PageView` e `InitiateCheckout` y exige consentimiento.
+- `index.html` y `en/index.html` actualizan sus cinco CTA de entradas/tickets a la nueva URL oficial.
+- `index.html` actualiza el texto de la sección `El Festival` y `en/index.html` actualiza `The Festival` con el copy entregado por el usuario traducido al inglés.
 
 ## Aislamiento
 
-- `index.html`, `en/index.html`, `gracias/index.html` y `error-reserva/index.html` no incluyen Meta.
-- El antiguo `meta-pixel.js` global se elimina.
-- La llamada prohibida a `Purchase` se elimina de `/gracias/`.
-- No existen otros Pixel ID, CAPI ni tracking server-side en el código ejecutable versionado.
+- `index.html`, `en/index.html`, `gracias/index.html` y `error-reserva/index.html` no incluyen el Pixel ID ejecutable.
+- El Pixel se carga exclusivamente desde `/ads` mediante `ads/meta-pixel.js`.
+- No se añade `Purchase`, CAPI ni tracking server-side.
 
 ## Git y publicación
 
-El usuario autorizó el commit `actualización_ads` y el push de `feat/ads-landing` el 2026-08-19. No se autorizaron PR, merge ni despliegue.
+No se ha hecho commit, push, merge ni despliegue para esta nueva modificación. Requiere autorización expresa posterior.

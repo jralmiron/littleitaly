@@ -48,8 +48,9 @@
 ## DEC-ADS-006 — Contenido y activos vigentes
 
 - Fecha: 2026-08-18
-- Estado: aprobada
-- Decisión: usar los datos, la URL de ticketera y los activos actualmente versionados: 27 y 28 de agosto de 2026; 19:00 h hasta cierre; Plaza de Toros de Torremolinos; ticketera `https://zibarit.com/s/l8Nl9V`; oferta gastronómica, música, shows y sorteo de un viaje a Roma para dos personas. No se mostrará precio porque no figura en la fuente confirmada.
+- Estado: SUPERADA PARCIALMENTE
+- Decisión histórica: usar los datos y activos entonces versionados: 27 y 28 de agosto de 2026; 19:00 h hasta cierre; Plaza de Toros de Torremolinos; ticketera `https://zibarit.com/s/l8Nl9V`; oferta gastronómica, música, shows y sorteo de un viaje a Roma para dos personas. No se mostraba precio porque no figuraba en la fuente confirmada.
+- Estado vigente desde 2026-08-20: la URL de ticketera autorizada es `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`.
 - Motivo: el usuario confirma expresamente que ningún dato ha cambiado.
 - Afecta a: copy, imágenes, CTA, metadatos y QA de `/ads`.
 - Evidencia o referencia: confirmación expresa del usuario del 2026-08-18 y contenido actual de `index.html`.
@@ -73,3 +74,21 @@ La auditoría posterior sustituyó esta decisión: añadir un sticky que no exis
 - Motivo: la primera implementación fue rechazada por ser un rediseño y no una reproducción exacta.
 - Afecta a: `ads/index.html`, documentación, activos y QA.
 - Evidencia o referencia: auditoría externa y orden expresa del usuario del 2026-08-18.
+
+## DEC-ADS-009 — Landing minimalista para campañas Meta
+
+- Fecha: 2026-08-20
+- Estado: APROBADA PARA IMPLEMENTACIÓN LOCAL
+- Decisión: sustituir la copia completa de la Home en `/ads` por una landing muy directa con imagen estática, botón de compra, botón a la web completa y consentimiento de medición.
+- Motivo: reducir fricción desde campañas de Meta y facilitar la venta de entradas y la medición del píxel.
+- Afecta a: `ads/index.html`, `imgs/landing-meta.jpeg`, documentación y QA.
+- Evidencia o referencia: orden expresa del usuario del 2026-08-20.
+
+## DEC-ADS-010 — Nueva URL oficial de ticketera
+
+- Fecha: 2026-08-20
+- Estado: APROBADA PARA IMPLEMENTACIÓN LOCAL
+- Decisión: los botones de entradas/tickets deben abrir `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`, sin coma final.
+- Motivo: el usuario confirma que es la ticketera vigente.
+- Afecta a: `index.html`, `en/index.html` y `ads/index.html`.
+- Evidencia o referencia: orden expresa del usuario del 2026-08-20.

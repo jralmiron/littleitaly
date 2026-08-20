@@ -1,22 +1,24 @@
-# Little Italy Ads — Especificación final de fidelidad
+# Little Italy Ads — Especificación vigente
 
-**Fecha:** 2026-08-18
+**Fecha:** 2026-08-20
 
-**Estado:** APROBADA TRAS AUDITORÍA EXTERNA
+**Estado:** ACTUALIZADA PARA LANDING MINIMALISTA DE META
 
 ## Regla principal
 
-`/ads` debe reproducir la Home española sin rediseñar, resumir, reordenar ni sustituir contenido. Los textos comerciales, imágenes, estilos, estructura visual, responsive, formularios, navegación, bloques legales y animaciones deben conservarse.
+`/ads` es una landing específica para campañas de Meta, enfocada a venta rápida de entradas. Ya no reproduce la Home completa: usa una imagen estática aprobada, dos botones y consentimiento de medición.
 
-## Únicas diferencias autorizadas
+## Contenido autorizado
 
-1. Rutas relativas necesarias por encontrarse el documento dentro de `ads/`.
-2. `canonical` de `https://www.littleitalygastrofest.es/ads`.
-3. `robots: noindex, follow`.
-4. Los enlaces denominados «Entradas», «Comprar entradas» o «Consigue tus entradas» abren la ticketera oficial `https://zibarit.com/s/l8Nl9V` en una pestaña nueva.
-5. `data-ticket-cta` en esos enlaces para medir la interacción.
-6. Carga de `ads/meta-pixel.js` exclusivamente desde `/ads`.
-7. Aviso de consentimiento con aceptación y rechazo, basado en el diseño que ya utilizaba la web.
+1. Imagen estática: `imgs/landing-meta.jpeg`.
+2. Botón principal: `Comprar entradas` hacia la ticketera oficial `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`.
+3. Botón secundario: `Ver toda la información` hacia la Home.
+4. Mensajes breves orientados a conversión, sin precio ni datos no confirmados.
+5. `canonical` de `https://www.littleitalygastrofest.es/ads`.
+6. `robots: noindex, follow`.
+7. `data-ticket-cta` en el botón de compra para medir la interacción.
+8. Carga de `ads/meta-pixel.js` exclusivamente desde `/ads`.
+9. Aviso de consentimiento con aceptación y rechazo.
 
 ## Analítica
 
@@ -29,10 +31,8 @@
 
 ## Criterios de aceptación
 
-- Igualdad literal del texto comercial.
-- Mismo inventario de imágenes y mismos atributos visuales.
-- CSS comercial idéntico.
-- Misma respuesta responsive al compartir el CSS original.
-- Todos los CTA de entradas deben abrir Zibarit y solicitar un único `InitiateCheckout` por clic si existe consentimiento.
-- Todos los recursos locales deben responder correctamente por HTTP.
-- Ningún cambio en Home salvo la retirada previamente aprobada del Pixel y su aviso específico.
+- `/ads` carga rápido y ofrece un flujo directo Meta Ads → `/ads` → Zibarit.
+- El botón de compra funciona aunque se rechace la medición.
+- El Pixel solo se inicializa si existe consentimiento aceptado.
+- El clic en compra solicita `InitiateCheckout` solo si existe consentimiento.
+- La Home no se rediseña por esta modificación.

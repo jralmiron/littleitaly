@@ -1,29 +1,27 @@
-# Little Italy Ads — Informe de QA final
+# Little Italy Ads — Informe de QA local
 
-**Fecha:** 2026-08-19
+**Fecha:** 2026-08-20
 
-**Estado:** QA TÉCNICO PASS / PARIDAD COMERCIAL PASS
+**Estado:** QA TÉCNICO LOCAL PASS
 
 | Comprobación | Resultado |
 | --- | --- |
-| Texto Home frente a `/ads` | PASS — 354/354 fragmentos iguales |
-| Imágenes Home frente a `/ads` | PASS — 35/35 iguales |
-| CSS comercial | PASS — coincidencia byte a byte |
-| Imagen responsive `<source>` | PASS — mismo activo |
-| Recursos locales de `/ads` | PASS — 26 recursos HTTP 200 |
-| Rutas `/`, `/ads/`, `/en/`, `/gracias/`, `/error-reserva/` | PASS — HTTP 200 |
-| JavaScript inline de `/ads` | PASS — 2/2 scripts con sintaxis válida |
+| Repo sincronizado con `origin/main` antes de modificar | PASS — base `572cf6a2424c49b00549e3fa5ee4c2538edcf31c` |
+| CTA de entradas en Home española | PASS — 5/5 apuntan a `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320` |
+| CTA de tickets en Home inglesa | PASS — 5/5 apuntan a `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320` |
+| URL con coma final | PASS — ausente |
+| URL antigua `https://zibarit.com/s/l8Nl9V` en HTML ejecutable | PASS — ausente |
+| `/ads` minimalista | PASS — 1 imagen estática, 2 enlaces principales |
+| Imagen `/ads` | PASS — `../imgs/landing-meta.jpeg` existe |
+| CTA de compra `/ads` | PASS — 1 enlace con `data-ticket-cta` |
+| Consentimiento `/ads` | PASS — botones de aceptar/rechazar presentes |
 | `ads/meta-pixel.js` | PASS — sintaxis válida |
-| Pixel sin consentimiento | PASS — no crea `fbq` ni carga SDK |
-| Rechazo | PASS — persiste `rejected` y no emite eventos |
-| Aceptación | PASS — una inicialización y un `PageView` |
-| Segundo `PageView` en la misma carga | PASS — bloqueado |
-| CTA consentido | PASS — `InitiateCheckout` |
-| CTA de entradas | PASS — 5/5 a Zibarit con `target` y `rel` correctos |
-| Meta fuera de `/ads` | PASS — sin referencias ejecutables |
-| `Purchase`, CAPI y segundo Pixel ID | PASS — ausentes |
+| JavaScript inline de `/ads` | PASS — sintaxis válida |
+| `Purchase` en `/ads` | PASS — ausente |
+| Pixel ID ejecutable fuera de `/ads` | PASS — ausente |
+| Recursos HTTP locales | PASS — `/`, `/en/`, `/ads/`, `/ads/meta-pixel.js`, `/imgs/landing-meta.jpeg` devuelven 200 |
 | `git diff --check` | PASS |
 
-## Verificación visual
+## Nota visual
 
-La equivalencia visual queda respaldada por construcción y por la igualdad del CSS, texto, estructura comercial e inventario de imágenes. No se obtuvo captura de navegador porque el entorno no incluye un ejecutable y la descarga de Chromium fue bloqueada por la red del entorno. Esta limitación no oculta una diferencia detectada; no se afirma que se haya realizado una captura real.
+No se ha hecho captura comparativa de navegador. La revisión actual es técnica/local y queda pendiente la revisión visual final del usuario antes de commit, push o despliegue.

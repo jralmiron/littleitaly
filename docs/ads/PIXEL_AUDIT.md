@@ -97,8 +97,9 @@ Estas inconsistencias se documentan; no se propone modificar textos legales sin 
 
 ## 8. CTA actuales
 
-- `index.html:654` y `en/index.html:654` enlazan a `https://zibarit.com/s/l8Nl9V` en una pestaña nueva.
-- Los CTA del hero y navegación solo desplazan a `#entradas`.
+- Estado histórico auditado antes de la actualización del 2026-08-20: `index.html:654` y `en/index.html:654` enlazaban a `https://zibarit.com/s/l8Nl9V` en una pestaña nueva.
+- Estado histórico auditado antes de la actualización del 2026-08-20: los CTA del hero y navegación solo desplazaban a `#entradas`.
+- Nota 2026-08-20: el estado vigente se documenta en `LANDING_SPEC.md` y `PROJECT_STATE.md`; los CTA de entradas/tickets preparados en local apuntan a `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`.
 - Ningún enlace llama a `LittleItalyMeta.trackInitiateCheckout()`.
 - El único comportamiento JavaScript asociado al CTA externo es una vibración/animación visual.
 
