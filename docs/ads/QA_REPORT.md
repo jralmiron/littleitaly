@@ -11,9 +11,9 @@
 | CTA de tickets en Home inglesa | PASS — 5/5 apuntan a `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320` |
 | URL con coma final | PASS — ausente |
 | URL antigua `https://zibarit.com/s/l8Nl9V` en HTML ejecutable | PASS — ausente |
-| `/ads` minimalista | PASS — 1 imagen estática, 2 enlaces principales |
+| `/ads` minimalista | PASS — 1 imagen estática clicable, botón de compra y botón de información |
 | Imagen `/ads` | PASS — `../imgs/landing-meta.jpeg` existe |
-| CTA de compra `/ads` | PASS — 1 enlace con `data-ticket-cta` |
+| CTA de compra `/ads` | PASS — cartel y botón de compra con `data-ticket-cta` |
 | Consentimiento `/ads` | PASS — botones de aceptar/rechazar presentes |
 | `ads/meta-pixel.js` | PASS — sintaxis válida |
 | JavaScript inline de `/ads` | PASS — sintaxis válida |

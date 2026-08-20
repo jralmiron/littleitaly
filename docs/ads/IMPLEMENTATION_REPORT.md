@@ -10,8 +10,8 @@
 
 - `ads/index.html` se sustituye por una landing minimalista para campañas Meta.
 - La landing usa la imagen estática `imgs/landing-meta.jpeg` entregada por el usuario.
-- `/ads` tiene solo dos enlaces principales: `Comprar entradas` y `Ver toda la información`.
-- El botón de compra abre `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`, sin coma final.
+- `/ads` mantiene dos acciones principales: el cartel y `Comprar entradas` abren la ticketera; `Ver toda la información` abre la Home.
+- El cartel y el botón de compra abren `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`, sin coma final.
 - Se conserva el consentimiento de medición con aceptar/rechazar.
 - `ads/meta-pixel.js` mantiene únicamente `PageView` e `InitiateCheckout` y exige consentimiento.
 - `index.html` y `en/index.html` actualizan sus cinco CTA de entradas/tickets a la nueva URL oficial.

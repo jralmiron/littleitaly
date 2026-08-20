@@ -16,7 +16,7 @@
 4. Mensajes breves orientados a conversión, sin precio ni datos no confirmados.
 5. `canonical` de `https://www.littleitalygastrofest.es/ads`.
 6. `robots: noindex, follow`.
-7. `data-ticket-cta` en el botón de compra para medir la interacción.
+7. `data-ticket-cta` en el cartel clicable y en el botón de compra para medir la interacción.
 8. Carga de `ads/meta-pixel.js` exclusivamente desde `/ads`.
 9. Aviso de consentimiento con aceptación y rechazo.
 
@@ -31,7 +31,7 @@
 
 ## Criterios de aceptación
 
-- `/ads` carga rápido y ofrece un flujo directo Meta Ads → `/ads` → Zibarit.
+- `/ads` carga rápido y ofrece un flujo directo Meta Ads → `/ads` → Zibarit; el cartel y el botón de compra abren entradas.
 - El botón de compra funciona aunque se rechace la medición.
 - El Pixel solo se inicializa si existe consentimiento aceptado.
 - El clic en compra solicita `InitiateCheckout` solo si existe consentimiento.
