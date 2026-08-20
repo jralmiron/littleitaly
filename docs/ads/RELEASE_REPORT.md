@@ -15,9 +15,17 @@
 
 ## URLs previstas
 
-Landing de campañas:
+Landing principal y de campañas:
+
+`https://www.littleitalygastrofest.es/`
+
+Landing secundaria compatible:
 
 `https://www.littleitalygastrofest.es/ads`
+
+Web completa:
+
+`https://www.littleitalygastrofest.es/web.html`
 
 Ticketera oficial:
 

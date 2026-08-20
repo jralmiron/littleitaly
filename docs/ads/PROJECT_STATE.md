@@ -12,11 +12,11 @@
 
 - `/ads` pasa de ser copia completa de la Home a landing minimalista para Meta.
 - Se añade `imgs/landing-meta.jpeg` como imagen estática principal aprobada.
-- El cartel y el botón principal de `/ads` abren la ticketera oficial `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`.
+- El cartel y el botón principal de `/` y `/ads` abren la ticketera oficial `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`.
 - El botón secundario de `/ads` lleva a la web completa.
 - Se conserva el consentimiento con aceptación/rechazo y el Pixel aislado en `/ads`.
 - Los CTA de entradas/tickets de `index.html` y `en/index.html` apuntan a la nueva URL de Zibarit.
-- Se actualiza el texto de la sección `El Festival` en la Home española y la sección `The Festival` en la Home inglesa según el copy entregado por el usuario.
+- La web completa española queda accesible en `/web.html`; la raíz `/` pasa a mostrar la landing directa con Pixel coordinado.
 
 ## Pendiente
 

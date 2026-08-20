@@ -6,13 +6,13 @@
 
 ## Regla principal
 
-`/ads` es una landing específica para campañas de Meta, enfocada a venta rápida de entradas. Ya no reproduce la Home completa: usa una imagen estática aprobada, dos botones y consentimiento de medición.
+`/` y `/ads` funcionan como landing de entrada directa, enfocada a venta rápida de entradas. Ya no reproduce la Home completa: usa una imagen estática aprobada, dos botones y consentimiento de medición.
 
 ## Contenido autorizado
 
 1. Imagen estática: `imgs/landing-meta.jpeg`.
 2. Botón principal: `Comprar entradas` hacia la ticketera oficial `https://app.zibarit.com/event/e67FOE?from=share&zsl=2320`.
-3. Botón secundario: `Ver toda la información` hacia la Home.
+3. Botón secundario: `Accede a nuestra web` hacia `/web.html`, donde queda accesible la web completa.
 4. Mensajes breves orientados a conversión, sin precio ni datos no confirmados.
 5. `canonical` de `https://www.littleitalygastrofest.es/ads`.
 6. `robots: noindex, follow`.
@@ -31,7 +31,7 @@
 
 ## Criterios de aceptación
 
-- `/ads` carga rápido y ofrece un flujo directo Meta Ads → `/ads` → Zibarit; el cartel y el botón de compra abren entradas.
+- `/` y `/ads` cargan rápido y ofrecen un flujo directo → Zibarit; el cartel y el botón de compra abren entradas.
 - El botón de compra funciona aunque se rechace la medición.
 - El Pixel solo se inicializa si existe consentimiento aceptado.
 - El clic en compra solicita `InitiateCheckout` solo si existe consentimiento.
